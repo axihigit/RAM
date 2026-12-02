@@ -1,0 +1,2 @@
+Implemented and verified a 1-bit synchronous RAM module (`ram_1bit.v`) with a comprehensive testbench (`tb_ram_1bit.v`) using Icarus Verilog and GTKWave. Validated data write (`0` and `1`), read retention despite input fluctuations, and high-impedance (`1'bz`) tri-state output when deselected (`cs = 0`). Next step: scaling to a parameterized multi-word memory array.
+<img width="1920" height="812" alt="ram_1bit vcd" src="https://github.com/user-attachments/assets/34182d2a-431f-4e95-8068-6217c2af8ec1" />
